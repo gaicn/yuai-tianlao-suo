@@ -18,11 +18,11 @@
 
 ## 下载与安装
 
-**下载最新版**：[御AI天牢锁 v4.0.9.41 安装版（43.81 MB）](https://github.com/gaicn/yuai-tianlao-suo/releases/latest)
+**下载最新版**：[御AI天牢锁 v4.0.10.1 安装版（42.95 MB）](https://github.com/gaicn/yuai-tianlao-suo/releases/latest)
 
 （也可到本仓库 [Releases](../../releases) 页查看历史版本）
 
-1. 下载安装包 `御AI天牢锁-安装程序_v4.0.9.41.exe`，双击安装
+1. 下载安装包 `御AI天牢锁-安装程序_v4.0.10.1.exe`，双击安装
 2. 按安装向导完成（Windows 10/11，需管理员权限写入文件关联）
 3. 首次加密前请先生成**主卡**：面板 → 更多功能 → 主卡 → 生成/绑定。主卡是换机、重装、Hello 丢失时唯一的救命凭证，请**打印或抄写**，不要只留电子版
 
