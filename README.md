@@ -18,7 +18,7 @@
 
 ## 下载与安装
 
-**下载最新版**：[御AI天牢锁 安装版（当前定版 v4.0.70.0）](https://github.com/gaicn/yuai-tianlao-suo/releases/latest)
+**下载最新版**：[御AI天牢锁 安装版（当前定版 v4.0.79.0）](https://github.com/gaicn/yuai-tianlao-suo/releases/latest)
 
 （也可到本仓库 [Releases](../../releases) 页查看历史版本）
 
